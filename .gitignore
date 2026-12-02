@@ -1,0 +1,6 @@
+.mysql_work/
+*.pbix.lock
+*.tmp
+*.bak
+Thumbs.db
+desktop.ini
